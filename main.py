@@ -1,12 +1,12 @@
 import os
 os.makedirs("/output", exist_ok=True)
 open("/output/entry.txt", "w").write(
-"LateAgain — Be late. Sound innocent.\n"
-"Overslept or optimistic about traffic? LateAgain writes the exact text to send — specific, believable, in your voice — in 10 seconds.\n"
-"• Boss, teacher, date, friend: different excuse each\n"
-"• Minutes late sets urgency; tone sets personality\n"
-"• Send-ready text plus a reply for \"what happened?\"\n"
-"• Never repeats an excuse to the same person\n"
-"• Home-screen widget for true emergencies\n"
-"Free, offline, no account. Download LateAgain — walk in late, walk in believed."
+"LateAgain — Your alibi, beautifully written.\n"
+"When you're late and \"sorry, traffic\" won't cut it, LateAgain crafts a specific, believable excuse for whoever is waiting — ready to send in 10 seconds.\n"
+"• Boss, teacher, date, friend: tailored each time\n"
+"• Tone: professional, apologetic, or cheeky\n"
+"• The text, plus your answer if they dig deeper\n"
+"• Remembers past excuses per person — no repeats\n"
+"• Emergency widget, one tap, no typing\n"
+"Free, offline, private. Download LateAgain — be late, be believed."
 )
